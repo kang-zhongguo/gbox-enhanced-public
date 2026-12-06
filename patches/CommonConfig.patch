@@ -1,0 +1,12 @@
+--- /tmp/gms/CommonConfig.smali.bak	2026-12-05 23:36:00
++++ /tmp/gms/gbox-dec/smali_classes3/com/gbox/android/response/CommonConfig.smali	2026-12-05 23:36:00
+@@ -1349,8 +1349,7 @@
+ .method public isGpOpen()Z
+     .locals 1
+ 
+-    .line 1
+-    iget-boolean v0, p0, Lcom/gbox/android/response/CommonConfig;->gpOpen:Z
++    const/4 v0, 0x1
+ 
+     return v0
+ .end method
